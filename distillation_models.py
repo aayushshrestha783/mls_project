@@ -1,6 +1,4 @@
 """Frozen teachers, soft-label training, and fusion-guided error weighting.
-
-Reuses models.py. No regression surrogate and no outer-test-based selection.
 """
 
 import hashlib
