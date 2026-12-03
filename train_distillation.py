@@ -1,6 +1,4 @@
 """Fusion-guided radar error weighting, optional soft distillation, and sensor control.
-
-Add beside data_loader.py, models.py and evaluate.py. Historical files stay unchanged.
 """
 
 import argparse
